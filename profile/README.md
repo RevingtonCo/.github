@@ -5,7 +5,7 @@
 </picture>
 </p>
 
-We turn ideas into products. We invent new things of our own, and we build for founders and companies who bring us an idea. Revington Corporations is a company registered in Sri Lanka.
+We turn ideas into products. We invent new things of our own, and we build for founders and companies who bring us an idea. Revington Corporations is a company registered in Sri Lanka. More about our products and our work is on [revington.co](https://revington.co).
 
 ## Our products
 
@@ -94,4 +94,4 @@ We say no to agents that decide alone who gets a job or a loan. We also say no w
 - **An idea:** [hello@revington.co](mailto:hello@revington.co). Say who has the problem, what they do today and what the product should do. Leave secrets out of the first message.
 - **A bug:** open an issue for [Sightline](https://github.com/ravindu-rev/sightline/issues), [Ruralz](https://github.com/ravindu-rev/ruralz/issues) or [tinker-pdf](https://github.com/ravindu-rev/tinker-pdf/issues).
 - **A question:** use the [discussions](https://github.com/ravindu-rev/sightline/discussions) for Sightline, [support@ariel-official.com](mailto:support@ariel-official.com) for Ariel, and [hello@revington.co](mailto:hello@revington.co) for the rest.
-- **A security problem:** please not in a public issue. For [Sightline](https://github.com/ravindu-rev/sightline/security) and [Ruralz](https://github.com/ravindu-rev/ruralz/security), choose "Report a vulnerability" on the security page. For tinker-pdf, write to [hello@revington.co](mailto:hello@revington.co), and for Ariel to [support@ariel-official.com](mailto:support@ariel-official.com).
+- **A security problem:** please not in a public issue. For [Sightline](https://github.com/ravindu-rev/sightline/security), [Ruralz](https://github.com/ravindu-rev/ruralz/security) and [tinker-pdf](https://github.com/ravindu-rev/tinker-pdf/security), choose "Report a vulnerability" on the security page. For Ariel, write to [support@ariel-official.com](mailto:support@ariel-official.com).
