@@ -1,7 +1,9 @@
+<p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./images/revington-logo-white.svg">
   <img src="./images/revington-logo.svg" alt="Revington" width="420">
 </picture>
+</p>
 
 We turn ideas into products. We invent new things of our own, and we build for founders and companies who bring us an idea. Revington Corporations is a company registered in Sri Lanka.
 
